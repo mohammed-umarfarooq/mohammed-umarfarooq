@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Profile Animations
 
 on:
   # Run automatically every 12 hours
@@ -25,7 +25,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate the snake SVG files
+      - name: Generate Snake SVG files
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -33,7 +33,13 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push snake to output branch
+      - name: Generate Pac-Man Contribution Graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          output_path: dist/pacman.svg
+
+      - name: Push animations to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
