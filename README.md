@@ -3,13 +3,13 @@
 
 <!-- Animated Typing Intro -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Hey!+I'm+Mohammed+Umar+Farooq+%F0%9F%91%8B;Creator+of+Duo+Clash+on+Google+Play+%F0%9F%8E%AE;AI+%26+Deep+Learning+%7C+Computational+Simulations;Building+with+Python%2C+TypeScript+%26+Flutter%2FAndroid" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Hey!+I'm+Mohammed+Umar+Farooq+%F0%9F%91%8B;Creator+of+Duo+Clash+on+Google+Play+%F0%9F%8E%AE;AI+%26+Deep+Learning+%7C+Computational+Simulations;Building+with+Python%2C+TypeScript+%26+Android" alt="Typing SVG" />
 </p>
 
 <!-- Quick Action Badges -->
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.duoclash.game&pcampaignid=web_share">
-    <img src="https://img.shields.io/badge/Google_Play-Duo_Clash-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Duo Clash on Google Play" />
+    <img src="https://img.shields.io/badge/Google_Play-Duo_Clash-01875f?style=for-the-badge&logo=google-play&logoColor=white" alt="Duo Clash on Google Play" />
   </a>
   <a href="https://mohammed-umarfarooq.github.io">
     <img src="https://img.shields.io/badge/Website-Portfolio-0e75b6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
@@ -22,17 +22,22 @@
   <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Divider" />
 </p>
 
-## 🎮 Featured App Spotlight: **Duo Clash: 2 Player & Arcade**
+## 🎮 App Highlight — **Duo Clash: 2 Player & Arcade**
 
-<div align="center">
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.duoclash.game&pcampaignid=web_share">
+    <img src="./assets/duo-clash-banner.svg" width="100%" alt="Duo Clash: 2 Player & Arcade on Google Play" />
+  </a>
+</p>
 
-| 🏆 **Published on Google Play Store** — *by MUF Studios* |
-| :--- |
-| **Duo Clash** is a fast-paced mobile arcade and local multiplayer game pack designed for **2-player split-screen duels**, **tabletop classics**, and **solo mini-games** — all on a single device! |
-| • ⚡ **2-Player Split-Screen Duels:** Play head-to-head with friends on one phone/tablet<br>• 🎲 **Tabletop & Arcade Collection:** Multiple mini-games in one lightweight package<br>• 📱 **Offline Ready:** Instant pick-up-and-play fun anywhere |
-| <a href="https://play.google.com/store/apps/details?id=com.duoclash.game&pcampaignid=web_share"><img src="https://img.shields.io/badge/Download_on-Google_Play-01875f?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" /></a> <a href="https://github.com/mohammed-umarfarooq/duo-clash-privacy-policy"><img src="https://img.shields.io/badge/Privacy-Policy-374151?style=for-the-badge&logo=shield&logoColor=white" alt="Privacy Policy" /></a> |
-
-</div>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.duoclash.game&pcampaignid=web_share">
+    <img src="https://img.shields.io/badge/Download_Now-Google_Play_Store-00c853?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+  </a>
+  <a href="https://github.com/mohammed-umarfarooq/duo-clash-privacy-policy">
+    <img src="https://img.shields.io/badge/Duo_Clash-Privacy_Policy-374151?style=for-the-badge&logo=shield&logoColor=white" alt="Privacy Policy" />
+  </a>
+</p>
 
 <p align="center">
   <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Divider" />
@@ -46,7 +51,7 @@
 - 🧠 **AI & Deep Learning** — Built CNN & GAN models for deepfake detection and AI-assisted engineering tools
 - 🔬 **Computational Modeling** — Finite-difference simulations for nanoparticle drug delivery & ornithopter aerodynamics in **Python**
 - 🌐 **Web & Mobile** — Shipping apps with **TypeScript**, **HTML/CSS**, and **Jupyter Notebooks**
-- ⚡ **Fun Fact:** Always down to turn complex math or game ideas into working software
+- ⚡ **Fun Fact:** Always turning complex math, AI models, and arcade ideas into real products
 
 <br clear="right"/>
 
@@ -58,7 +63,11 @@
 
 ### 👾 Pac-Man Eating My Commits
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mohammed-umarfarooq/mohammed-umarfarooq/output/pacman.svg" alt="Pac-Man Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohammed-umarfarooq/mohammed-umarfarooq/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mohammed-umarfarooq/mohammed-umarfarooq/output/pacman-contribution-graph.svg">
+    <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/mohammed-umarfarooq/mohammed-umarfarooq/output/pacman-contribution-graph.svg">
+  </picture>
 </p>
 
 ### 🐍 Pixel Snake Eating My Commits
@@ -111,31 +120,21 @@
 ## 📊 Live GitHub Analytics
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=mohammed-umarfarooq&theme=tokyonight&show_icons=true" alt="GitHub Stats" />
-  <img src="https://ghstats.dev/api/top-langs?username=mohammed-umarfarooq&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mohammed-umarfarooq&theme=tokyonight" alt="Profile Details & Activity" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mohammed-umarfarooq&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mohammed-umarfarooq&theme=tokyonight" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mohammed-umarfarooq&theme=tokyonight&utcOffset=5.5" alt="Productive Time" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammed-umarfarooq&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 🏆 Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohammed-umarfarooq&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
-
-### 📈 Contribution Activity Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammed-umarfarooq&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
-
 <p align="center">
   <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Divider" />
-</p>
-
-<!-- Dev Quote -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </p>
 
 <!-- Animated Footer Banner -->
