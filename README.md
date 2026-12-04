@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.duoclash.game&pcampaignid=web_share">
-    <img src="./assets/duo-clash-banner.svg" width="100%" alt="Duo Clash: 2 Player & Arcade on Google Play" />
+    <img src="./assets/duo-clash-arcade.svg" width="100%" alt="Duo Clash: 2 Player & Arcade on Google Play" />
   </a>
 </p>
 
