@@ -1,5 +1,7 @@
-<!-- Animated Cyberpunk Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Mohammed%20Umar%20Farooq&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=AI%20%E2%80%A2%20Computational%20Modeling%20%E2%80%A2%20Game%20%26%20App%20Dev%20(MUF%20Studios)&descAlignY=58&descSize=15&animation=twinkling" width="100%" />
+<!-- Custom Animated Cyberpunk Hero Banner -->
+<p align="center">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Mohammed Umar Farooq Banner" />
+</p>
 
 <!-- Animated Typing Intro -->
 <p align="center">
@@ -137,5 +139,7 @@
   <img src="./assets/pixel-divider.svg" width="100%" alt="Pixel Divider" />
 </p>
 
-<!-- Animated Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=110&section=footer" width="100%" />
+<!-- Custom Animated Footer Banner -->
+<p align="center">
+  <img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
+</p>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="800" height="90">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f72585" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="90" rx="12" fill="url(#footGrad)"/>
+  <path d="M0,30 Q200,60 400,30 T800,30 L800,90 L0,90 Z" fill="url(#footWave)"/>
+  <text x="400" y="56" fill="#e2e8f0" font-family="monospace" font-size="13" text-anchor="middle">Thanks for visiting!  ★  Star a repo or try Duo Clash on Google Play  ★</text>
+</svg>
